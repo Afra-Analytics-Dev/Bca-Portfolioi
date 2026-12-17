@@ -1,0 +1,101 @@
+Age,Gender,Location,Category,Price,Quantity,Transaction_Date,Amount,Payment_Method
+64,Male,Chicago,Home & Kitchen,300.55,5,2025-05-19,1502.75,Debit Card
+42,Male,Houston,Toys,98.06,3,2025-05-09,294.18,Debit Card
+20,Female,Phoenix,Clothing,396.94,1,2025-05-10,396.94,Credit Card
+63,Female,Los Angeles,Electronics,219.78,4,2025-05-23,879.12,PayPal
+54,Male,Phoenix,Electronics,121.81,5,2025-05-05,609.05,Credit Card
+33,Male,Los Angeles,Home & Kitchen,344.96,2,2025-07-02,689.92,Credit Card
+53,Female,Phoenix,Toys,236.5,4,2025-03-24,946.0,Cash
+55,Female,Chicago,Books,90.18,1,2025-01-18,90.18,Debit Card
+48,Female,Phoenix,Electronics,125.7,5,2024-09-12,628.5,Debit Card
+58,Female,Houston,Toys,131.38,5,2024-11-25,656.9,PayPal
+38,Female,Chicago,Home & Kitchen,419.04,1,2025-03-22,419.04,Cash
+24,Male,Chicago,Toys,326.28,5,2025-04-06,1631.4,Credit Card
+28,Female,Houston,Home & Kitchen,334.7,1,2025-09-02,334.7,Cash
+61,Male,Chicago,Toys,89.93,3,2025-02-06,269.79,Debit Card
+28,Male,New York,Books,143.21,5,2025-02-25,716.05,Debit Card
+22,Female,New York,Electronics,101.38,4,2025-03-20,405.52,PayPal
+28,Male,Los Angeles,Home & Kitchen,317.03,2,2025-03-09,634.06,PayPal
+31,Male,Los Angeles,Books,325.92,2,2025-01-18,651.84,Debit Card
+37,Male,Houston,Clothing,83.51,2,2025-07-20,167.02,Cash
+18,Male,Phoenix,Clothing,86.01,1,2024-11-07,86.01,Debit Card
+60,Male,Houston,Toys,362.05,5,2025-03-25,1810.25,PayPal
+37,Female,Phoenix,Clothing,11.76,5,2025-06-20,58.8,Cash
+62,Female,Phoenix,Clothing,202.42,1,2024-11-13,202.42,Debit Card
+56,Female,New York,Clothing,150.46,1,2025-03-03,150.46,Debit Card
+64,Female,New York,Home & Kitchen,283.56,3,2025-01-25,850.68,Debit Card
+49,Male,New York,Clothing,241.86,1,2024-10-25,241.86,Credit Card
+59,Female,New York,Toys,124.18,5,2025-04-12,620.9,Credit Card
+21,Female,Houston,Books,377.52,4,2025-05-13,1510.08,Debit Card
+37,Female,Phoenix,Clothing,451.2,1,2024-11-11,451.2,Cash
+57,Female,Chicago,Books,279.42,3,2024-11-03,838.26,Credit Card
+65,Female,Chicago,Electronics,408.7,5,2025-05-11,2043.5,Credit Card
+61,Male,Los Angeles,Toys,412.29,2,2025-04-27,824.58,Credit Card
+33,Female,Houston,Home & Kitchen,30.04,2,2024-10-29,60.08,Cash
+63,Male,Phoenix,Electronics,109.86,3,2025-01-17,329.58,Debit Card
+31,Female,Houston,Electronics,224.13,1,2025-06-19,224.13,PayPal
+30,Male,Phoenix,Clothing,100.04,3,2025-02-11,300.12,Credit Card
+38,Female,Los Angeles,Home & Kitchen,472.07,3,2025-04-29,1416.21,Cash
+35,Female,Houston,Clothing,248.74,4,2024-10-27,994.96,PayPal
+63,Male,Phoenix,Home & Kitchen,367.07,1,2024-11-17,367.07,Debit Card
+43,Male,Los Angeles,Electronics,174.55,4,2025-01-31,698.2,PayPal
+38,Female,Chicago,Toys,52.67,4,2024-10-31,210.68,Debit Card
+36,Male,Chicago,Electronics,361.43,3,2024-12-08,1084.29,Cash
+64,Male,Houston,Electronics,87.02,4,2025-04-18,348.08,Debit Card
+20,Male,Los Angeles,Books,387.45,5,2025-07-23,1937.25,PayPal
+21,Male,Houston,Clothing,97.03,2,2024-10-02,194.06,Debit Card
+29,Female,New York,Toys,213.8,5,2025-04-21,1069.0,PayPal
+54,Male,Houston,Electronics,487.92,3,2025-03-13,1463.76,Cash
+49,Female,New York,Toys,245.54,3,2024-09-09,736.62,Debit Card
+60,Male,Phoenix,Home & Kitchen,291.69,1,2025-05-17,291.69,Debit Card
+33,Male,New York,Clothing,211.86,5,2025-08-31,1059.3,Debit Card
+33,Female,Phoenix,Home & Kitchen,117.58,1,2025-07-07,117.58,PayPal
+27,Female,Phoenix,Electronics,199.56,2,2025-05-24,399.12,Credit Card
+32,Female,Los Angeles,Electronics,49.79,1,2024-10-13,49.79,PayPal
+46,Female,New York,Books,299.62,3,2025-06-14,898.86,PayPal
+55,Female,Houston,Toys,138.16,2,2025-01-30,276.32,Debit Card
+50,Female,Phoenix,Home & Kitchen,163.91,4,2025-08-24,655.64,PayPal
+51,Male,Chicago,Clothing,100.31,2,2025-05-02,200.62,Credit Card
+26,Female,New York,Books,179.09,2,2025-06-07,358.18,PayPal
+32,Female,Los Angeles,Toys,479.37,3,2024-11-15,1438.11,Credit Card
+40,Male,Phoenix,Clothing,408.74,3,2025-06-28,1226.22,Credit Card
+59,Male,New York,Clothing,433.14,5,2024-12-29,2165.7,Credit Card
+61,Female,Chicago,Books,204.54,2,2025-04-19,409.08,Cash
+39,Female,Chicago,Clothing,489.94,4,2025-06-27,1959.76,Cash
+61,Male,Chicago,Electronics,419.78,2,2025-04-03,839.56,PayPal
+49,Female,New York,Home & Kitchen,335.0,3,2025-01-01,1005.0,Debit Card
+31,Female,Phoenix,Clothing,252.96,1,2024-11-27,252.96,Credit Card
+59,Male,Los Angeles,Toys,372.87,3,2024-11-23,1118.61,Credit Card
+34,Female,Chicago,Home & Kitchen,281.08,5,2024-11-16,1405.4,Credit Card
+44,Male,Phoenix,Toys,219.41,3,2025-01-13,658.23,PayPal
+46,Male,New York,Home & Kitchen,45.39,1,2025-08-18,45.39,Debit Card
+54,Male,Los Angeles,Books,140.98,4,2024-10-29,563.92,Cash
+38,Female,New York,Clothing,377.4,5,2024-12-05,1887.0,PayPal
+24,Male,New York,Electronics,369.25,1,2025-02-11,369.25,Debit Card
+20,Female,New York,Home & Kitchen,186.45,1,2024-09-16,186.45,Credit Card
+26,Female,New York,Books,295.82,2,2025-08-29,591.64,PayPal
+36,Female,New York,Electronics,472.21,4,2025-05-27,1888.84,Cash
+20,Female,Chicago,Toys,471.14,2,2024-11-09,942.28,Cash
+54,Male,Los Angeles,Books,193.46,5,2025-03-11,967.3,Debit Card
+31,Female,Los Angeles,Electronics,184.7,3,2025-01-08,554.1,Cash
+42,Female,Phoenix,Electronics,115.56,5,2024-09-24,577.8,PayPal
+38,Male,Houston,Books,421.97,1,2024-11-07,421.97,PayPal
+47,Female,Chicago,Home & Kitchen,483.37,5,2025-08-27,2416.85,PayPal
+18,Male,Phoenix,Home & Kitchen,388.76,2,2025-03-09,777.52,Debit Card
+34,Female,New York,Clothing,224.37,5,2025-06-14,1121.85,Debit Card
+52,Male,Houston,Electronics,298.83,4,2025-03-18,1195.32,Debit Card
+48,Male,Houston,Home & Kitchen,270.22,2,2025-08-09,540.44,Cash
+56,Female,Phoenix,Home & Kitchen,453.0,1,2025-09-01,453.0,Cash
+51,Female,Phoenix,Books,385.96,1,2024-10-24,385.96,Credit Card
+38,Female,Phoenix,Books,346.74,1,2025-02-01,346.74,PayPal
+33,Female,Chicago,Electronics,274.03,5,2025-08-25,1370.15,Debit Card
+53,Female,Phoenix,Clothing,455.09,2,2025-05-23,910.18,PayPal
+57,Male,Los Angeles,Toys,262.42,2,2025-08-30,524.84,Cash
+52,Female,Chicago,Electronics,423.99,1,2025-03-15,423.99,Debit Card
+28,Male,Los Angeles,Electronics,197.46,1,2025-07-11,197.46,Credit Card
+19,Female,Los Angeles,Electronics,12.09,1,2024-09-27,12.09,PayPal
+56,Male,New York,Toys,59.94,4,2025-02-28,239.76,Credit Card
+58,Male,Houston,Home & Kitchen,95.49,2,2025-06-01,190.98,Credit Card
+26,Female,New York,Books,361.22,5,2025-02-07,1806.1,Debit Card
+24,Female,New York,Toys,353.19,4,2025-02-19,1412.76,Debit Card
+59,Male,Houston,Home & Kitchen,79.06,3,2025-03-05,237.18,Debit Card

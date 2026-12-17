@@ -1,0 +1,51 @@
+Assignment 6: Data Reporting Tools
+
+Objective
+Design and implement a comprehensive data reporting solution using multiple visualization tools and techniques to demonstrate effective data communication.
+
+Tools & Technologies
+Primary Tools: Python, Plotly, Pandas
+
+Dataset: Superstore Sales Data (2,000 records, 2022-2023)
+
+Output: Interactive HTML dashboard
+
+Key Deliverables Completed
+
+Visualization Library (15+ Chart Types)
+
+2. Statistical charts: Line, Bar, Histogram, Scatter, Box plots
+
+3. Advanced visualizations: Heat maps, Treemap, Radar, Waterfall, Sankey
+
+4. Interactive features: Zoom, hover tooltips, filtering, animations
+
+Data Presentation
+
+i. Advanced tables with sorting, filtering, pagination
+
+ii. Conditional formatting and calculated columns
+
+iii. Export functionality (CSV, Excel, PDF)
+
+Dashboard System
+
+a. Executive dashboard with KPI summary cards
+
+b. Operational dashboards for sales, finance, marketing
+
+c. Drill-down navigation and mobile-responsive design
+
+Interactive Features
+
+Cross-filtering between visualizations
+
+2. Self-service analytics interface
+
+3. Parameter controls and what-if analysis
+
+4. Real-time data exploration
+
+Outcome
+
+Successfully delivered a production-ready data reporting solution that transforms raw data into actionable business insights through interactive visualizations and user-friendly dashboards, meeting all assignment requirements and exceeding expectations for functionality and design quality.
